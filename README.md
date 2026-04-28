@@ -121,15 +121,28 @@ Results are saved to `results/<env_name>/<planner>/metrics.csv` with columns: `S
 Analyze and plot results:
 
 ```bash
-python result_analyzer.py
-python bench_fig.py
+python scripts/result_analyzer.py
+python scripts/bench_fig.py
 ```
 
 ---
 
+## Citation
+
+If you use this code in your research, please cite:
+
+```bibtex
+@article{raxit2026multi,
+  title={Multi-Robot Trajectory Planning via Constrained Bayesian Optimization and Local Cost Map Learning with STL-Based Conflict Resolution},
+  author={Raxit, Sourav and Newaz, Abdullah Al Redwan and Fuentes, Jose and Padrao, Paulo and Cavalcanti, Ana and Bobadilla, Leonardo},
+  journal={arXiv preprint arXiv:2603.05767},
+  year={2026}
+}
+```
+
 ## Baseline Comparison
 
-This repository includes a comparison against [stgcs](https://github.com/reso1/stgcs). The `stgcs/` directory contains the baseline setup.
+Results in the paper are compared against [stgcs](https://github.com/reso1/stgcs).
 
 ---
 
@@ -147,6 +160,8 @@ This repository includes a comparison against [stgcs](https://github.com/reso1/s
 ├── test/                       # YAML scenario configs
 ├── viz/                        # Python trajectory visualizer
 ├── scripts/                    # Plotting and analysis utilities
-├── results/                    # Benchmark output (generated)
+├── demos/                      # Demo videos
+├── gui/                        # Interactive 2D environment editor (standalone)
+├── single_robot/               # Single-robot benchmarking
 └── run.sh / run_all.sh         # Convenience run scripts
 ```
