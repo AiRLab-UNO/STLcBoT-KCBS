@@ -1,0 +1,6 @@
+obs.type = obstacles[i][0];
+obs.width = obstacles[i][3] * 2;
+obs.height = obstacles[i][4] * 2;
+obs.x = obstacles[i][1] - obs.width / 2.0;
+obs.y = obstacles[i][2] + obs.height / 2.0;
+

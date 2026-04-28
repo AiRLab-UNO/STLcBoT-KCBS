@@ -1,0 +1,49 @@
+name: nav_fiu_three_robots_v2_bugtrap
+num_robots: 6
+dt: 0.1
+predict_time: 100.0
+max_speed: 1.0
+min_speed: -1.0
+max_yawrate: 0.55
+goal_radius: 0.1
+robot_radius: 0.01
+pref_speed_index: 10
+num_samples: 15
+solver_time: 30
+start:
+  - [-2.0, 0.0, 1.57]
+  - [ 0.0, 12.0, 1.57 ]
+  - [ -2.5, 6.0, 1.57 ]
+  - [-2.0, 10.0, 1.57 ]
+  - [-2.0, 3.0, 1.57]
+  - [0.0, 9.5, 1.57]
+
+goal:
+  - [8.0, 2.0]
+  - [8.0, 5.5]
+  - [3.5, 2.0]
+  - [8.0, 1.3]
+  - [7.0, 7.0]
+  - [6.0, 2.0]
+
+workspace_bounds:
+  - [-3.0, -3.0]
+  - [14.0, 14.0]
+
+merge_bound: 60
+
+# Bugtrap obstacles: large blocks forming a U-shape around (60,60) goal
+obstacles:
+  - [1, 2.0, 2.0, 0.5, 2.0]
+  - [1, 6.0, 0.5, 3.5, 0.5]
+  - [1, 10.0, 6.0, 0.5, 6.0]
+  - [ 1, 6.0, 11.5, 3.5, 0.5 ]
+  - [ 1, 2.0, 9.5, 0.5, 2.5 ]
+
+#  # Extra random obstacles from original map
+#  - [1, 35.3004, 25.882, 4.0, 4.0]
+#  - [1, 12.0665, 25.882, 4.0, 4.0]
+#  - [2, 46.8173, 48.8994, 2.0, 2.0]
+#  - [2, 23.7836, 48.8994, 2.0, 2.0]
+#  - [2, 47.8187, 14.4289, 2.0, 2.0]
+#  - [2, 23.7836, 15.5409, 2.0, 2.0]

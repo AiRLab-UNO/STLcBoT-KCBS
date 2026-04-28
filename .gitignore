@@ -1,0 +1,53 @@
+# Build output
+build/
+cmake-build-debug/
+
+# CMake generated
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Compiled object files
+*.o
+*.a
+*.so
+*.dylib
+
+# Bundled dependencies
+limbo/
+
+# Planner output
+plan.txt
+spec_file.txt
+plan_exp*.txt
+
+# Benchmark results (generated — reproduce with run_all.sh)
+results/
+results_bak/
+
+# Videos and images (generated)
+*.mp4
+*.gif
+*.png
+paper_panels/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db

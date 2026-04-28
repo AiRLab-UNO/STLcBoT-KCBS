@@ -1,0 +1,25 @@
+max_speed: 1.0
+min_speed: 0.0
+max_yawrate: 0.6981
+verbose: false
+
+dt: 0.1
+predict_time: 3.0 #1.85
+
+goal_radius: 0.04
+robot_radius: 0.02
+obstacle_length: 0.25
+
+
+name: "env1"
+start: [6.0, 2.5, 1.5707]
+goal: [13.5, 17.5]
+pref_speed_index: 5
+num_samples: 5 # number of samples for limbo parameter
+boundary: [-0.25, 20.25, -0.25, 20.25]
+origin: [0.0, 0.0]
+
+obstacles: [[1.0, 10.0, 3.75, 0.5, 4.0],
+            [1.0, 10.0, 16.25, 0.5, 4.0],
+            [1.0, 4.375, 10.0, 4.625, 0.5],
+            [1.0, 15.625, 10.0, 4.625, 0.5]]

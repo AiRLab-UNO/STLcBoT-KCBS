@@ -1,0 +1,4 @@
+ENV1: test/circle_2n.yaml
+ENV2: test/simple_2n.yaml
+ENV3: test/forest_2n.yaml
+ENV4: test/bugtrap_2n.yaml
