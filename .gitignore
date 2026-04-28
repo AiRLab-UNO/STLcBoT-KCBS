@@ -1,3 +1,6 @@
+# Claude Code guidance file (local only)
+CLAUDE.md
+
 # Build output
 build/
 cmake-build-debug/
