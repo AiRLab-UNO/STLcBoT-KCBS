@@ -1,5 +1,7 @@
 # STL-BOW: Signal Temporal Logic Guided Multi-Robot Motion Planning
 [![arXiv](https://img.shields.io/badge/arXiv-cs.RO%202604.22189-b31b1b.svg)](https://arxiv.org/abs/2604.22189)
+
+
 A C++17 framework for coordinating multiple robots under Signal Temporal Logic (STL) constraints. It couples a high-level conflict resolution layer with a low-level kinodynamic motion planner, enabling scalable multi-robot planning in complex environments.
 
 ---
