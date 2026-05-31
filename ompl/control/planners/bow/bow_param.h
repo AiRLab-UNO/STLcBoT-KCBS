@@ -19,7 +19,7 @@ namespace limbo
         };
 
         struct init_randomsampling {
-            BO_PARAM(int, samples, num_samples);
+            static int samples() { return num_samples; }
         };
 
 

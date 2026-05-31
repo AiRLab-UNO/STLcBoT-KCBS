@@ -11,6 +11,7 @@ include_directories(
         ${PROJECT_SOURCE_DIR}/ompl
         ${EIGEN3_INCLUDE_DIR}
         include
+        include/limbo
 )
 
 add_executable(STL_BOW_Lite
